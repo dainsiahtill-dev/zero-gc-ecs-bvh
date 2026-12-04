@@ -1,0 +1,85 @@
+{
+  "name": "@monster-world/zero-gc-ecs-bvh",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Zero-GC Cache-Coherent SAH FlatBVH, Continuous Capsule Sweep CCD, and Generational Sparse-Set ECS for TypeScript & Three.js.",
+  "keywords": [
+    "ecs",
+    "sparse-set",
+    "bvh",
+    "sah",
+    "raycast",
+    "ccd",
+    "capsule-sweep",
+    "zero-gc",
+    "threejs",
+    "game-engine"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ecs": {
+      "types": "./dist/ecs.d.ts",
+      "import": "./dist/ecs.js"
+    },
+    "./bvh": {
+      "types": "./dist/FlatBVH.d.ts",
+      "import": "./dist/FlatBVH.js"
+    },
+    "./ccd": {
+      "types": "./dist/CapsuleSweep.d.ts",
+      "import": "./dist/CapsuleSweep.js"
+    },
+    "./float": {
+      "types": "./dist/DeterministicFloat.d.ts",
+      "import": "./dist/DeterministicFloat.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "examples",
+    "tests",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE",
+    "benchmark.mjs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "benchmark": "node benchmark.mjs",
+    "test": "npm run build && node --test tests/unit.mjs",
+    "lab": "node examples/serve.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "lab:standalone": "npm run build && node examples/standalone.mjs",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dainsiahtill-dev/zero-gc-ecs-bvh.git"
+  },
+  "config": {
+    "labPort": 4315
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "three": "0.187.0",
+    "typescript": "7.0.2",
+    "playwright-core": "1.65.2",
+    "vite": "8.3.8"
+  },
+  "peerDependenciesMeta": {
+    "three": {
+      "optional": true
+    }
+  }
+}

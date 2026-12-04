@@ -1,0 +1,38 @@
+{
+  "package": "@monster-world/zero-gc-ecs-bvh",
+  "chrome": "157.0.8103.80",
+  "viewport": [
+    835,
+    574
+  ],
+  "mobileViewport": [
+    364,
+    388
+  ],
+  "result": {
+    "rays": {
+      "mode": "rays",
+      "rays": 144,
+      "hits": 130,
+      "triangles": 4224,
+      "nodes": 1993,
+      "entities": 144,
+      "differences": 0,
+      "maxError": 8.881784197001252e-16,
+      "bruteMs": 24.100000143051147,
+      "bvhMs": 0.08888889021343654,
+      "fingerprint": "3ed05ba8·3f321cbe"
+    },
+    "contact": {
+      "mode": "sweep",
+      "offset": 0,
+      "toi": 0.23030303030303031,
+      "fingerprint": "3ed05ba8·3f321cbe",
+      "entities": 144
+    },
+    "missAt": 0.75,
+    "nodeAndBrowserFingerprint": "3ed05ba8·3f321cbe"
+  },
+  "errors": [],
+  "externalRequests": []
+}

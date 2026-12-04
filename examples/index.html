@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>空间查询 · zero-gc-ecs-bvh</title>
+    <link rel="stylesheet" href="./lab.css" />
+    <style>
+      :root {
+        --accent: #88abe1;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/vendor/build/three.module.js",
+          "@monster-world/zero-gc-ecs-bvh": "/dist/index.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main>
+      <div class="mast"><b>@monster-world/zero-gc-ecs-bvh</b><span>BVH / CCD</span></div>
+      <header>
+        <h1 lang="en">Spatial queries</h1>
+        <p>空间查询</p>
+      </header>
+      <div class="work">
+        <section class="stage" aria-label="空间查询 三维视图">
+          <div class="caption" aria-live="polite"></div>
+        </section>
+        <aside>
+          <h2>实验参数</h2>
+          <div id="controls"></div>
+          <div id="extra"></div>
+        </aside>
+      </div>
+      <dl id="metrics" aria-label="实测结果"></dl>
+      <footer>用相同的射线查询同一片地形，观察碰撞时刻与确定性重放。</footer>
+      <p id="error" role="alert"></p>
+    </main>
+    <script type="module">
+      import('./lab.js').catch((e) => {
+        document.querySelector('#error').textContent = e.message;
+        console.error(e);
+      });
+    </script>
+  </body>
+</html>
